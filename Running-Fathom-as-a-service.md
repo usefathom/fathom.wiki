@@ -13,13 +13,13 @@ Type=simple
 WorkingDirectory=/path/to/fathom
 User=username
 Restart=always
-ExecStart=fathom server --webroot=/path/to/fathom --port=9000
+ExecStart=fathom server --port=9000
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-Replace `/path/to/fathom` with the actual path to where you moved your Fathom web files. Change `username` with your Linux username.
+Change `username` with your Linux username in the above example.
 
 Save the file and run `sudo systemctl daemon-reload` to load the changes from disk. 
 
