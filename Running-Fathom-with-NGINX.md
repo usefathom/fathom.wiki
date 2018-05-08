@@ -1,0 +1,16 @@
+With the [Fathom service up & running](https://github.com/usefathom/fathom/wiki/Running-Fathom-as-a-service), putting NGINX in front of Fathom is as easy as using `proxy_pass` with the port you're running Fathom on.
+
+File: `/etc/nginx/sites-enabled/yourfathom.com`
+
+```
+server {
+	server_name yourfathom.com;
+
+	location / {
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header X-Forwarded-For $remote_addr;
+		proxy_set_header Host $host;
+		proxy_pass http://127.0.0.1:9000; 
+	}
+}
+```
