@@ -1,4 +1,4 @@
-To run Fathom as a service on Ubuntu 16.04 or later, first ensure you have the `fathom` binary installed and in your `PATH` somewhere.
+To run Fathom as a service on Ubuntu 16.04 or later, first ensure you have the `fathom` binary installed and in your `$PATH` so that the command exists.
 
 File: `/etc/systemd/system/fathom.service`
 
@@ -11,15 +11,15 @@ After=network.target
 [Service]
 Type=simple
 WorkingDirectory=/path/to/fathom
-User=username
+User=$USER
 Restart=always
-ExecStart=fathom server --port=9000
+ExecStart=fathom server
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-Change `username` with your Linux username in the above example.
+Change `$USER` with your Linux username in the above example.
 
 Save the file and run `sudo systemctl daemon-reload` to load the changes from disk. 
 
