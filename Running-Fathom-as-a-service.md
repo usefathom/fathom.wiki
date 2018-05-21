@@ -12,7 +12,7 @@ After=network.target
 Type=simple
 User=$USER
 Restart=always
-ExecStart=fathom server
+ExecStart=fathom server --addr=:9000
 
 [Install]
 WantedBy=multi-user.target
