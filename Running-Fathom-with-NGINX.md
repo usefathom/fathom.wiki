@@ -14,3 +14,14 @@ server {
 	}
 }
 ```
+
+### Test NGINX configuration
+```
+sudo nginx -t
+```
+
+### Reload NGINX configuration
+
+```
+sudo service nginx reload
+```
