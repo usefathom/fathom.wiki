@@ -10,7 +10,6 @@ After=network.target
 
 [Service]
 Type=simple
-WorkingDirectory=/path/to/fathom
 User=$USER
 Restart=always
 ExecStart=fathom server
