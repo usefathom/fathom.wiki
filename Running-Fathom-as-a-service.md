@@ -2,7 +2,7 @@ To run Fathom as a service (so it keeps on running in the background and is auto
 
 Then, create a new service config file in the `/etc/systemd/system/` directory.
 
-File: `/etc/systemd/system/fathom.service`
+Example file: `/etc/systemd/system/fathom.service`
 
 The file should have the following contents, with `$USER` substituted with your actual username.
 
