@@ -10,7 +10,7 @@ fathom --config=/home/john/fathom.env server
 
 The default configuration looks like this:
 
-`
+```
 FATHOM_DEBUG=true
 FATHOM_DATABASE_DRIVER="sqlite3"
 FATHOM_DATABASE_NAME="./fathom.db"
@@ -18,4 +18,4 @@ FATHOM_DATABASE_USER=""
 FATHOM_DATABASE_PASSWORD=""
 FATHOM_DATABASE_HOST=""
 FATHOM_SECRET="random-secret-string"
-`
+```
