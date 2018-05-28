@@ -1,4 +1,4 @@
-Let's say you have the Fathom server listening on port 9000 and want to serve it on your domain, `yourdomain.com`.
+Let's say you have the Fathom server listening on port 9000 and want to serve it on your domain, `yourfathom.com`.
 
 We can use NGINX to redirect all traffic for a certain domain to our Fathom application by using the `proxy_pass` directive combined with the port Fathom is listening on. 
 
