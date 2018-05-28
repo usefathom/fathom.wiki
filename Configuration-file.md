@@ -20,11 +20,15 @@ FATHOM_DATABASE_HOST=""
 FATHOM_SECRET="random-secret-string"
 ```
 
-| Name        | Description           | 
-| ------------- |:-------------:|
-| FATHOM_DEBUG | |
-| FATHOM_DEBUG | |
-| FATHOM_DEBUG | |
-| FATHOM_DEBUG | |
-| FATHOM_DEBUG | |
-| FATHOM_DEBUG | |
+### Accepted values & defaults
+
+| Name | Default | Description
+| :---- | :---| :---
+| FATHOM_DEBUG | `false` | If `true` will write more log messages.
+| FATHOM_SERVER_ADDR | `:8080` | The server address to listen on
+| FATHOM_DATABASE_DRIVER | `sqlite3` | The database driver to use: `mysql`, `postgres` or `sqlite3`
+| FATHOM_DATABASE_NAME |  | The name of the database to connect to (or path to database file if using sqlite3)
+| FATHOM_DATABASE_USER |  | Database connection user
+| FATHOM_DATABASE_PASSWORD | | Database connection password
+| FATHOM_DATABASE_HOST |  | Database connection host
+| FATHOM_SECRET |  | Random string, used for signing session cookies
