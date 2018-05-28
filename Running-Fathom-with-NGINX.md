@@ -1,8 +1,8 @@
-With the [Fathom service up & running](https://github.com/usefathom/fathom/wiki/Running-Fathom-as-a-service), our Fathom application is now serving up a website on port 9000. 
+Let's say you have the Fathom server listening on port 9000 and want to serve it on your domain, `yourdomain.com`.
 
 We can use NGINX to redirect all traffic for a certain domain to our Fathom application by using the `proxy_pass` directive combined with the port Fathom is listening on. 
 
-File: `/etc/nginx/sites-enabled/yourfathom.com`
+Create the following file in `/etc/nginx/sites-enabled/yourfathom.com`
 
 ```
 server {
