@@ -1,6 +1,6 @@
-All configuration in Fathom is optional, if you supply no configuration values then it will default to using a SQLite database in the current working directory.
+All configuration in Fathom is optional. If you supply no configuration values then Fathom will default to using a SQLite database in the current working directory.
 
-Most likely, you will want to use MySQL or PostgreSQL if you're planning on running Fathom for longer periods of time though.
+Most likely, you want to use MySQL or PostgreSQL if you're planning on running Fathom for longer periods of time though.
 
 To do so, either create a `.env` file in the working directory of your Fathom application or point Fathom to your configuration file by specifying the `--config` flag when starting Fathom.
 
@@ -19,3 +19,12 @@ FATHOM_DATABASE_PASSWORD=""
 FATHOM_DATABASE_HOST=""
 FATHOM_SECRET="random-secret-string"
 ```
+
+| Name        | Description           | 
+| ------------- |:-------------:|
+| FATHOM_DEBUG | |
+| FATHOM_DEBUG | |
+| FATHOM_DEBUG | |
+| FATHOM_DEBUG | |
+| FATHOM_DEBUG | |
+| FATHOM_DEBUG | |
