@@ -1,10 +1,11 @@
-To install Fathom on your server, start by [downloading an official binary distribution from the releases page](https://github.com/usefathom/fathom/releases) and place it in `/usr/local/vin`.
+To install Fathom on your server, start by [downloading an official binary distribution from the releases page](https://github.com/usefathom/fathom/releases) and place it in `/usr/local/bin`.
 
 ```sh
 wget https://github.com/usefathom/fathom/releases/download/latest/fathom-linux-amd64
 mv fathom-linux-amd64 /usr/local/bin/fathom
 chmod +x /usr/local/bin/fathom
 ```
+_(You most likely have to run these commands as root.)_
 
 Confirm that Fathom is installed properly by running `fathom --version`
 
