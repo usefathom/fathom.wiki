@@ -100,3 +100,24 @@ You should now be able to manually start your Fathom web server by issuing the f
 ```
 systemctl start fathom
 ```
+
+## Tracking snippet
+
+To actually track pageviews, add the following tracking snippet to all pages that you want to track. Replace `my-fathom-site.com` with the URL to your Fathom installation.
+
+```
+<!-- Fathom - simple website analytics - https://github.com/usefathom/fathom -->
+<script>
+(function(f, a, t, h, o, m){
+	a[h]=a[h]||function(){
+		(a[h].q=a[h].q||[]).push(arguments)
+	};
+	o=f.createElement('script'),
+	m=f.getElementsByTagName('script')[0];
+	o.async=1; o.src=t; o.id='fathom-script';
+	m.parentNode.insertBefore(o,m)
+})(document, window, '//my-fathom-site.com/tracker.js', 'fathom');
+fathom('trackPageview');
+</script>
+<!-- / Fathom -->
+```
