@@ -14,7 +14,7 @@ Fathom version 1.0.0
 
 ## Starting the Fathom web server
 
-To run the Fathom web server we will need to [configure Fathom](https://github.com/usefathom/fathom/wiki/Configuration-file) so that it can connect your database of choice. 
+To run the Fathom web server we will need to [configure Fathom](https://github.com/usefathom/fathom/wiki/Configuration-file) so that it can connect with your database of choice. 
 
 Let's create a new directory where we can store our configuration file & SQLite database.
 
