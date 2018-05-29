@@ -16,7 +16,8 @@ After=network.target
 Type=simple
 User=$USER
 Restart=always
-ExecStart=fathom --config=/path/to/fathom-config-file server
+WorkingDirectory=/etc/fathom # (or where fathom should store its files)
+ExecStart=fathom server
 
 [Install]
 WantedBy=multi-user.target
@@ -36,7 +37,7 @@ sudo systemctl stop fathom
 
 If you want to [modify the configuration values for your Fathom service](https://github.com/usefathom/fathom/wiki/Configuration-file), then change the line starting with `ExecStart=...` to include the path to your configuration file.
 
-For example, if you have a configuration file `/home/john/fathom.env` then the line would look like this:
+For example, if you have a configuration file `/home/john/fathom.env` then the line should look like this:
 
 ```
 ExecStart=fathom --config=/home/john/fathom.env server --addr=:9000
