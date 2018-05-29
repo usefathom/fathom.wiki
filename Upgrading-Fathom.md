@@ -14,6 +14,12 @@ chmod +x /usr/local/bin/fathom
 
 If you now run `fathom --version`, you should see that your system is running the latest version now. 
 
+```
+$ fathom --version
+Fathom version 1.0.0
+```
+
+
 ### Restarting your Fathom web server
 
 To start serving up the updated Fathom web application, you will have to restart the Fathom process that is running the web server.
