@@ -12,7 +12,7 @@ mv fathom-linux-amd64 /usr/local/bin/fathom
 chmod +x /usr/local/bin/fathom
 ``` 
 
-If you now run `fathom --version`, you should see that your system is running the latest version now. 
+If you now run `fathom --version`, you should see that your system is running the latest version. 
 
 ```
 $ fathom --version
