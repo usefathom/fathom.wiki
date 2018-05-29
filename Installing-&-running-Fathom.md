@@ -105,7 +105,7 @@ systemctl start fathom
 
 To actually track pageviews, add the following tracking snippet to all pages that you want to track. Replace `my-fathom-site.com` with the URL to your Fathom installation.
 
-```
+```html
 <!-- Fathom - simple website analytics - https://github.com/usefathom/fathom -->
 <script>
 (function(f, a, t, h, o, m){
