@@ -5,8 +5,6 @@ wget https://github.com/usefathom/fathom/releases/download/latest/fathom-linux-a
 mv fathom-linux-amd64 /usr/local/bin/fathom
 chmod +x /usr/local/bin/fathom
 ```
-_(You most likely have to run these commands as root.)_
-
 Confirm that Fathom is installed properly by running `fathom --version`
 
 ```sh
