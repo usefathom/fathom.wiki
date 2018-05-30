@@ -63,7 +63,7 @@ nginx -t
 service nginx reload
 ```
 
-If you now run `fathom server` again, you should be able to access your Fathom installation by browsing to `http://your-fathom-domain.com`.
+If you now run `fathom server` again, you should be able to access your Fathom installation by browsing to `http://my-fathom-site.com`.
 
 ## Automatically starting Fathom on boot
 
@@ -121,3 +121,13 @@ fathom('trackPageview');
 </script>
 <!-- / Fathom -->
 ```
+
+
+### SSL certificate
+
+With [Certbot](https://certbot.eff.org/docs/) for LetsEncrypt installed, adding an SSL certificate to your Fathom installation is as easy as running the following command.
+
+```
+certbot --nginx -d my-fathom-site.com
+```
+
