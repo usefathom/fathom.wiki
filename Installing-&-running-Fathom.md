@@ -37,6 +37,14 @@ If you now run `fathom server` then Fathom will start serving up a website on `l
 
 Check out the [configuration file documentation](https://github.com/usefathom/fathom/wiki/Configuration-file) for all possible configuration values, eg if you want to use MySQL or Postgres instead.
 
+## Register your admin user
+
+To register a user in the Fathom instance we just created, run the following command.
+
+```
+fathom register --email="john@email.com" --password="strong-password"
+```
+
 ## Using NGINX with Fathom
 
 We recommend using NGINX with Fathom it, as it simplifies running multiple sites from the same server and handling SSL certificates with LetsEncrypt.
