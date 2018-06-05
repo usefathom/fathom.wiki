@@ -2,13 +2,32 @@
 
 Have a look at the [installation instructions](https://github.com/usefathom/fathom/wiki/Installing-&-running-Fathom).
 
+---
+
 ### How do I upgrade Fathom to the latest version?
 
 By overwriting the fathom binary with the new version. Make sure to restart any running processes for the changes to take effect. More detailed instructions can be found here: [upgrading Fathom](https://github.com/usefathom/fathom/wiki/Upgrading-Fathom).
 
+---
+
 ### What databases can I use with Fathom?
 
 You can use Fathom with either MySQL, Postgres or SQLite. 
+
+
+---
+
+### How to configure Fathom?
+
+Create a file named `.env` in the working directory of your Fathom process. You can [find a list of accepted configuration values here](https://github.com/usefathom/fathom/wiki/Configuration-file).
+
+---
+
+### How to start tracking pageviews?
+
+Add the [tracking snippet](https://github.com/usefathom/fathom/wiki/Tracking-snippet) to all pages on your site that you want to keep track of.
+
+---
 
 ### What data does Fathom track?
 
