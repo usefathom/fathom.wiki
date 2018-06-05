@@ -6,6 +6,7 @@ How to:
 * [Upgrading Fathom to the latest version](https://github.com/usefathom/fathom/wiki/Upgrading-Fathom)
 * [Configure Fathom](https://github.com/usefathom/fathom/wiki/Configuration-file)
 * [Tracking snippet](https://github.com/usefathom/fathom/wiki/Tracking-snippet)
+* [Frequently asked questions](https://github.com/usefathom/fathom/wiki/FAQ)
 
 Misc:
 
