@@ -1,0 +1,17 @@
+### How do I install Fathom on my server?
+
+Have a look at the [installation instructions](https://github.com/usefathom/fathom/wiki/Installing-&-running-Fathom).
+
+### How do I upgrade Fathom to the latest version?
+
+By overwriting the fathom binary with the new version. Make sure to restart any running processes for the changes to take effect. More detailed instructions can be found here: [upgrading Fathom](https://github.com/usefathom/fathom/wiki/Upgrading-Fathom).
+
+### What databases can I use with Fathom?
+
+You can use Fathom with either MySQL, Postgres or SQLite. 
+
+### What data does Fathom track?
+
+Fathom tracks 0 personally identifiable information on your visitors. 
+
+When Fathom tracks a pageview, your visitor is assigned a random string which is used to determine whether it's a unique pageview. If your visitor visits another page on your site, the previous pageview is processed & deleted within 1 minute. If the visitor leaves your site, the pageview is processed & deleted when the session ends (in 30 minutes).
