@@ -90,7 +90,7 @@ Type=simple
 User=$USER
 Restart=always
 WorkingDirectory=/home/$USER/my-fathom-site
-ExecStart=fathom server
+ExecStart=/usr/local/bin/fathom server
 
 [Install]
 WantedBy=multi-user.target
