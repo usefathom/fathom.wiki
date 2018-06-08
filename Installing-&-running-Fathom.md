@@ -39,7 +39,7 @@ Check out the [configuration file documentation](https://github.com/usefathom/fa
 
 ## Register your admin user
 
-To register a user in the Fathom instance we just created, run the following command.
+To register a user in the Fathom instance we just created, run the following command from the directory where your `.env` file is. 
 
 ```
 fathom register --email="john@email.com" --password="strong-password"
