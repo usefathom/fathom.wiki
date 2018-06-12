@@ -34,3 +34,9 @@ Add the [tracking snippet](https://github.com/usefathom/fathom/wiki/Tracking-sni
 Fathom tracks 0 personally identifiable information on your visitors. 
 
 When Fathom tracks a pageview, your visitor is assigned a random string which is used to determine whether it's a unique pageview. If your visitor visits another page on your site, the previous pageview is processed & deleted within 1 minute. If the visitor leaves your site, the pageview is processed & deleted when the session ends (in 30 minutes).
+
+---
+
+### Fathom is not tracking my pageviews
+
+If you have the tracking snippet in place and Fathom is still not tracking you, most likely you have `navigator.doNotTrack` enabled. Fathom is respecting your browser's "Do Not Track" setting right now.
