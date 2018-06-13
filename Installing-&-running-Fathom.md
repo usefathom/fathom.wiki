@@ -106,7 +106,7 @@ systemctl enable my-fathom-site
 You should now be able to manually start your Fathom web server by issuing the following command.
 
 ```
-systemctl start fathom
+systemctl start my-fathom-site
 ```
 
 ## Tracking snippet
