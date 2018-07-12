@@ -17,7 +17,7 @@ FATHOM_DATABASE_NAME="./fathom.db"
 FATHOM_DATABASE_USER=""
 FATHOM_DATABASE_PASSWORD=""
 FATHOM_DATABASE_HOST=""
-FATHOM_DATABASE_SSLHOST=""
+FATHOM_DATABASE_SSLMODE=""
 FATHOM_SECRET="random-secret-string"
 ```
 
@@ -32,5 +32,5 @@ FATHOM_SECRET="random-secret-string"
 | FATHOM_DATABASE_USER |  | Database connection user
 | FATHOM_DATABASE_PASSWORD | | Database connection password
 | FATHOM_DATABASE_HOST |  | Database connection host
-| FATHOM_DATABASE_SSLHOST | | For a list of valid values, look [here for Postgres](https://www.postgresql.org/docs/9.1/static/libpq-ssl.html#LIBPQ-SSL-PROTECTION) and [here for MySQL](https://github.com/Go-SQL-Driver/MySQL/#tls)
+| FATHOM_DATABASE_SSLMODE | | For a list of valid values, look [here for Postgres](https://www.postgresql.org/docs/9.1/static/libpq-ssl.html#LIBPQ-SSL-PROTECTION) and [here for MySQL](https://github.com/Go-SQL-Driver/MySQL/#tls)
 | FATHOM_SECRET |  | Random string, used for signing session cookies
