@@ -16,6 +16,7 @@ After=network.target
 Type=simple
 User=$USER
 Restart=always
+RestartSec=6
 WorkingDirectory=/etc/fathom # (or where fathom should store its files)
 ExecStart=fathom server
 
