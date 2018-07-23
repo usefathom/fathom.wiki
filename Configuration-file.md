@@ -34,3 +34,13 @@ FATHOM_SECRET="random-secret-string"
 | FATHOM_DATABASE_HOST |  | Database connection host
 | FATHOM_DATABASE_SSLMODE | | For a list of valid values, look [here for Postgres](https://www.postgresql.org/docs/9.1/static/libpq-ssl.html#LIBPQ-SSL-PROTECTION) and [here for MySQL](https://github.com/Go-SQL-Driver/MySQL/#tls)
 | FATHOM_SECRET |  | Random string, used for signing session cookies
+
+### Common issues
+
+##### Fathom panics when trying to connect to Postgres: `pq: SSL is not enabled on the server`
+
+This usually means that you're running Postgres without SSL enabled. Set the `FATHOM_DATABASE_SSLMODE` config option to remedy this.
+
+```
+FATHOM_DATABASE_SSLMODE=prefer
+```
