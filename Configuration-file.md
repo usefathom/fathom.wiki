@@ -42,5 +42,5 @@ FATHOM_SECRET="random-secret-string"
 This usually means that you're running Postgres without SSL enabled. Set the `FATHOM_DATABASE_SSLMODE` config option to remedy this.
 
 ```
-FATHOM_DATABASE_SSLMODE=prefer
+FATHOM_DATABASE_SSLMODE=disable
 ```
