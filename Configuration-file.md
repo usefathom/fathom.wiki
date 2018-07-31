@@ -33,6 +33,7 @@ FATHOM_SECRET="random-secret-string"
 | FATHOM_DATABASE_PASSWORD | | Database connection password
 | FATHOM_DATABASE_HOST |  | Database connection host
 | FATHOM_DATABASE_SSLMODE | | For a list of valid values, look [here for Postgres](https://www.postgresql.org/docs/9.1/static/libpq-ssl.html#LIBPQ-SSL-PROTECTION) and [here for MySQL](https://github.com/Go-SQL-Driver/MySQL/#tls)
+| FATHOM_DATABASE_URL | | Can be used to specify the connection string for your database, as an alternative to the previous 5 settings. 
 | FATHOM_SECRET |  | Random string, used for signing session cookies
 
 ### Common issues
@@ -43,4 +44,18 @@ This usually means that you're running Postgres without SSL enabled. Set the `FA
 
 ```
 FATHOM_DATABASE_SSLMODE=disable
+```
+
+##### Using `FATHOM_DATABASE_URL`
+
+When using `FATHOM_DATABASE_URL` to manually specify your database connection string, there are a few important things to consider.
+
+- When using MySQL, include `?parseTime=true&loc=Local` in your DSN.
+- When using SQLite, include `?_loc=auto` in your DSN.
+
+Examples of valid values:
+
+```
+FATHOM_DATABASE_DRIVER=mysql
+FATHOM_DATABASE_URL=root:@tcp/fathom1?loc=Local&parseTime=true
 ```
