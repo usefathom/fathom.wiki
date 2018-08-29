@@ -89,6 +89,7 @@ After=network.target
 Type=simple
 User=$USER
 Restart=always
+RestartSec=3
 WorkingDirectory=/home/$USER/my-fathom-site
 ExecStart=/usr/local/bin/fathom server
 
