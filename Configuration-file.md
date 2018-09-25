@@ -1,6 +1,6 @@
 All configuration in Fathom is optional. If you supply no configuration values then Fathom will default to using a SQLite database in the current working directory.
 
-Most likely, you want to use MySQL or PostgreSQL if you're planning on running Fathom for longer periods of time though.
+If you're already running MySQL or PostgreSQL on the server you're installing Fathom on, you'll most likely want to use one of those as your database driver.
 
 To do so, either create a `.env` file in the working directory of your Fathom application or point Fathom to your configuration file by specifying the `--config` flag when starting Fathom.
 
