@@ -42,8 +42,10 @@ Check out the [configuration file documentation](https://github.com/usefathom/fa
 To register a user in the Fathom instance we just created, run the following command from the directory where your `.env` file is. 
 
 ```
-fathom register --email="john@email.com" --password="strong-password"
+fathom user add --email="john@email.com" --password="strong-password"
 ```
+
+**Note:** if you're running Fathom v1.0.1 or older, the command is `fathom register --email="john@email.com" --password="strong-password"`
 
 ## Using NGINX with Fathom
 
