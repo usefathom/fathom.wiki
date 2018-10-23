@@ -43,3 +43,14 @@ For example, if you have a configuration file `/home/john/fathom.env` then the l
 ```
 ExecStart=fathom --config=/home/john/fathom.env server --addr=:9000
 ```
+
+#### Start Fathom automatically at boot
+```
+sudo systemctl enable fathom
+```
+
+#### Stop Fathom from starting at boot
+
+```
+sudo systemctl disable fathom
+```
